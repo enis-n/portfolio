@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enis Nishori - Software/DevOps Engineer</title>
+    <style>
+        :root {
+            --primary: #2b6777;
+            --secondary: #52ab98;
+            --text: #333;
+            --light-bg: #f2f2f2;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--light-bg);
+            color: var(--text);
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 50px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            border-radius: 8px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            margin: 0;
+            color: var(--primary);
+            font-size: 2.5rem;
+            letter-spacing: -1px;
+        }
+
+        .contact-info {
+            font-size: 0.95rem;
+            color: #666;
+            margin-top: 10px;
+        }
+
+        .contact-info a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        h2 {
+            border-bottom: 2px solid var(--secondary);
+            padding-bottom: 5px;
+            color: var(--primary);
+            text-transform: uppercase;
+            font-size: 1.1rem;
+            margin-top: 30px;
+        }
+
+        .job-title-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+
+        .job-title {
+            font-weight: bold;
+            font-size: 1.1rem;
+            color: #111;
+        }
+
+        .job-date {
+            color: #777;
+            font-size: 0.9rem;
+        }
+
+        .company-name {
+            color: var(--secondary);
+            font-weight: 600;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        ul {
+            padding-left: 18px;
+            margin-top: 5px;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .skill-category {
+            font-size: 0.95rem;
+        }
+
+        .skill-category strong {
+            color: var(--primary);
+        }
+
+        .projects-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            list-style: none;
+            padding: 0;
+        }
+
+        .project-item {
+            background: #f9f9f9;
+            padding: 10px;
+            border-radius: 4px;
+            border-left: 3px solid var(--secondary);
+        }
+
+        .project-item a {
+            color: var(--primary);
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        @media (max-width: 600px) {
+
+            .skills-grid,
+            .projects-list {
+                grid-template-columns: 1fr;
+            }
+
+            .job-title-row {
+                flex-direction: column;
+            }
+
+            .container {
+                padding: 20px;
+            }
+        }
+
+        @media print {
+            body {
+                background: none;
+                padding: 0;
+            }
+
+            .container {
+                box-shadow: none;
+                margin: 0;
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Enis Nishori</h1>
+            <div class="contact-info">
+                Lipjan, Kosovo &bull; +383 45 834 810 &bull;
+                <a href="mailto:nishorienis1@gmail.com">nishorienis1@gmail.com</a><br>
+                <a href="https://linkedin.com/in/enis-nishori-a66607247">LinkedIn</a> &bull;
+                <a href="https://github.com/enis-n">GitHub</a>
+            </div>
+        </header>
+
+        <section>
+            <h2>Professional Summary</h2>
+            <p>Applications Administrator with over three years of experience in high-stakes banking environments.
+                Specialized in SQL Server optimization, system migrations, and cloud integration (Azure). Interested
+                into roles Software/DevOps Engineering with a strong foundation in full-stack development and automated
+                workflows.</p>
+        </section>
+
+        <section>
+            <h2>Work Experience</h2>
+
+            <div class="job-title-row">
+                <span class="job-title">Applications Administrator</span>
+                <span class="job-date">Oct 2023 &ndash; Present</span>
+            </div>
+            <span class="company-name">Quipu</span>
+            <ul>
+                <li><strong>System Reliability:</strong> Maintain 24/7 availability for core banking systems, resolving
+                    technical bottlenecks for SQL Server-based applications.</li>
+                <li><strong>Cloud Migration:</strong> Facilitated the transition of on-premises services to
+                    <strong>Azure Cloud</strong>, managing installation and configuration.
+                </li>
+                <li><strong>Database Performance:</strong> Optimized complex SQL queries and stored procedures,
+                    significantly improving reporting speed and monitoring accuracy.</li>
+                <li><strong>Project Leadership:</strong> Managed technical upgrades for Navision, Hr applications
+                    ensuring zero data loss during critical migrations.</li>
+                <li><strong>Cross-Border Operations:</strong> Supported in testing and deployment for new branch
+                    launches in
+                    Kosovo and Albania.</li>
+            </ul>
+
+            <div class="job-title-row">
+                <span class="job-title">Applications Administrator Intern</span>
+                <span class="job-date">Apr 2023 &ndash; Oct 2023</span>
+            </div>
+            <span class="company-name">Quipu / ProCredit Bank Group</span>
+            <ul>
+                <li>Resolved L1 technical incidents for core banking infrastructure under strict SLA requirements.</li>
+                <li>Automated operational reporting by developing custom SQL scripts and data analysis tools.</li>
+                <li>Conducted internal security audits to ensure compliance with international IT security standards.
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category"><strong>Languages:</strong> C#, .NET Core, Java (Spring Boot), Python
+                    (Django), JavaScript, Kotlin</div>
+                <div class="skill-category"><strong>Cloud & DevOps:</strong> Azure, SQL Server, MongoDB, ITIL v4, System
+                    Monitoring</div>
+                <div class="skill-category"><strong>Web:</strong> Node.js, React, HTML5, CSS3, Express.js</div>
+                <div class="skill-category"><strong>Soft Skills:</strong> Problem-solving, Technical Documentation, Team
+                    Collaboration</div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Key Projects</h2>
+            <div class="projects-list">
+                <div class="project-item"><a href="https://github.com/enis-n/Job-Application-Tracker">Job Tracker</a>:
+                    A backend CRUD application for career management.</div>
+                <div class="project-item"><a href="https://github.com/enis-n/social-app">Social Media App</a>: Scalable
+                    backend/frontend using modern architecture.</div>
+                <div class="project-item"><a href="https://weatherapp121.netlify.app">Weather Dashboard</a>: Real-time
+                    API integration and responsive UI.</div>
+                <div class="project-item"><a href="https://github.com/enis-n/blogItEdu">Blog Engine</a>: Robust content
+                    management system.</div>
+                <div class="project-item"><a href="https://rps121.netlify.app/">Rock-Paper</a>: Game with JavaScript.
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Education & Certifications</h2>
+            <p><strong>BSc Computer Science Engineering</strong> | UBT Prishtina (Present)</p>
+            <ul>
+                <li><strong>Backend Development (Node.js, MongoDB)</strong> &ndash; Beetroot Academy</li>
+                <li><strong>ITIL&reg; v4 Foundation</strong> (2024 - 2027)</li>
+                <li><strong>Full-stack Development (Big Data & Cloud Computing, Python, Java Enterprise and Mobile
+                        development)</strong> &ndash;ICT for Kosovo’s Growth</li>
+                <li><strong>Full-stack Development (HTML, CSS, Node.js, MongoDB)</strong> &ndash; PEN NGO</li>
+                <li><strong>Mobile development (Swift, Node.js, React, Kotlin)</strong> &ndash; AUK</li>
+            </ul>
+        </section>
+    </div>
+</body>
+
+</html>
